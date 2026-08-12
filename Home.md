@@ -4,7 +4,7 @@
 
 ## Descripción
 
-DibujadorProcesosWeb es un proyecto académico orientado al desarrollo de un visor y editor web de procesos empresariales en un entorno multiempresa.
+Este proyecto académico tiene como objetivo desarrollar un visor y editor web de procesos empresariales en un entorno multiempresa.
 
 Cada empresa contará con sus propios usuarios y procesos, manteniendo la información separada entre organizaciones. El sistema permitirá consultar, crear, modificar y organizar procesos empresariales.
 
