@@ -1,4 +1,6 @@
-# DibujadorProcesosWeb
+# Editor y Visor de Procesos Empresariales
+
+**Proyecto DibujadorProcesosWeb**
 
 ## Descripción
 
